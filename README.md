@@ -1,14 +1,18 @@
 <!-- fiesta-world-snapshot -->
 # FiestaSMP Nether
 
-Latest documented snapshot `snapshot-2026-12-18-5`  
-Captured 2026-12-18 20:32 IST
+The Nether dimension of the main survival world. Restore it alongside the matching Overworld.
 
-The Nether dimension for the main survival world.
+## Latest documented snapshot
 
-## Matching releases
+- Release `snapshot-2026-12-18-5`
+- Captured 2026-12-18 20:32 IST
 
-Use the same snapshot tag for each world you restore.
+The date and release tag identify the saved files in this snapshot.
+
+## Matching world releases
+
+Use the same snapshot tag for all three survival dimensions. The maintenance world is a separate save.
 
 - [world](https://github.com/open-fiestasmp/world/releases/tag/snapshot-2026-12-18-5)
 - [world-nether](https://github.com/open-fiestasmp/world-nether/releases/tag/snapshot-2026-12-18-5)
@@ -17,15 +21,14 @@ Use the same snapshot tag for each world you restore.
 
 ## Download and restore
 
-1. Open the matching release and download **Source code (zip)**. Extract it. GitHub adds a wrapper folder. Allow enough disk space for the ZIP and extracted files.
-2. Stop the destination server and back up its existing worlds. Use the Minecraft version recorded in the world data.
-3. For Paper, copy the Overworld into its world folder, the Nether archive into `world_nether`, and the End archive into `world_the_end`. Keep the `DIM-1` and `DIM1` folders in their respective archives. Remove a stale `session.lock` only while the destination is stopped.
-4. For Java single-player, start with the Overworld as the save. Copy `DIM-1` from the matching Nether archive and `DIM1` from the matching End archive into the save. Keep the Overworld `level.dat`.
-
-Check the destination log and restored world before letting players in. The maintenance world is separate and can be restored into its own world folder.
+1. Open the release above and download **Source code (zip)**. Extract the ZIP. GitHub adds a wrapper folder, so use the files inside it. Leave enough disk space for both copies.
+2. Stop the destination server and back up its existing worlds. Use a compatible Minecraft version.
+3. For Paper, place the Overworld files in the main world folder. Place `DIM-1` from the Nether archive in `world_nether` and `DIM1` from the End archive in `world_the_end`. Keep each dimension folder intact. Remove a stale `session.lock` only while the destination is stopped.
+4. For Java single-player, use the Overworld as the save. Copy `DIM-1` and `DIM1` from the matching archives into the save, keeping the Overworld's `level.dat`.
+5. Start the destination and check its log and the world before inviting players. Restore the maintenance archive into its own world folder if needed.
 
 ## Snapshot notes
 
-These are saved files on disk. Changes still in memory at capture time may be missing. Runtime WorldTier access markers are excluded. A release being available does not mean a full restore has been verified.
+The snapshot contains files saved on disk. Changes still in memory at capture time may be missing. Runtime WorldTier access markers are excluded. A downloadable release alone does not confirm that a full restore has been tested. World archives may contain player data; handle those files with care.
 
-This community archive contains no server plugins or credentials. FiestaSMP is not affiliated with Mojang or Microsoft, and this archive does not include a Minecraft license.
+FiestaSMP is a community project and is not affiliated with Mojang or Microsoft. Minecraft is not included with this archive.
