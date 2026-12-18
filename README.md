@@ -5,8 +5,8 @@ The Nether dimension of the main survival world. Restore it alongside the matchi
 
 ## Latest documented snapshot
 
-- Release `snapshot-2026-12-18-6`
-- Captured 2026-12-18 20:32 IST
+- Release `snapshot-2026-12-18-7`
+- Captured 2026-12-18 23:31 IST
 
 The date and release tag identify the saved files in this snapshot.
 
@@ -14,10 +14,10 @@ The date and release tag identify the saved files in this snapshot.
 
 Use the same snapshot tag for all three survival dimensions. The maintenance world is a separate save.
 
-- [world](https://github.com/open-fiestasmp/world/releases/tag/snapshot-2026-12-18-6)
-- [world-nether](https://github.com/open-fiestasmp/world-nether/releases/tag/snapshot-2026-12-18-6)
-- [world-the-end](https://github.com/open-fiestasmp/world-the-end/releases/tag/snapshot-2026-12-18-6)
-- [world-maintaince](https://github.com/open-fiestasmp/world-maintaince/releases/tag/snapshot-2026-12-18-6)
+- [world](https://github.com/open-fiestasmp/world/releases/tag/snapshot-2026-12-18-7)
+- [world-nether](https://github.com/open-fiestasmp/world-nether/releases/tag/snapshot-2026-12-18-7)
+- [world-the-end](https://github.com/open-fiestasmp/world-the-end/releases/tag/snapshot-2026-12-18-7)
+- [world-maintaince](https://github.com/open-fiestasmp/world-maintaince/releases/tag/snapshot-2026-12-18-7)
 
 ## Download and restore
 
