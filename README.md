@@ -1,8 +1,8 @@
 <!-- fiesta-world-snapshot -->
 # FiestaSMP Nether
 
-Latest documented snapshot `snapshot-2026-12-18-4`  
-Captured 2026-12-18 18:19 IST
+Latest documented snapshot `snapshot-2026-12-18-5`  
+Captured 2026-12-18 20:32 IST
 
 The Nether dimension for the main survival world.
 
@@ -10,10 +10,10 @@ The Nether dimension for the main survival world.
 
 Use the same snapshot tag for each world you restore.
 
-- [world](https://github.com/open-fiestasmp/world/releases/tag/snapshot-2026-12-18-4)
-- [world-nether](https://github.com/open-fiestasmp/world-nether/releases/tag/snapshot-2026-12-18-4)
-- [world-the-end](https://github.com/open-fiestasmp/world-the-end/releases/tag/snapshot-2026-12-18-4)
-- [world-maintaince](https://github.com/open-fiestasmp/world-maintaince/releases/tag/snapshot-2026-12-18-4)
+- [world](https://github.com/open-fiestasmp/world/releases/tag/snapshot-2026-12-18-5)
+- [world-nether](https://github.com/open-fiestasmp/world-nether/releases/tag/snapshot-2026-12-18-5)
+- [world-the-end](https://github.com/open-fiestasmp/world-the-end/releases/tag/snapshot-2026-12-18-5)
+- [world-maintaince](https://github.com/open-fiestasmp/world-maintaince/releases/tag/snapshot-2026-12-18-5)
 
 ## Download and restore
 
