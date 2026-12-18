@@ -5,7 +5,7 @@ The Nether dimension of the main survival world. Restore it alongside the matchi
 
 ## Latest documented snapshot
 
-- Release `snapshot-2026-12-18-5`
+- Release `snapshot-2026-12-18-6`
 - Captured 2026-12-18 20:32 IST
 
 The date and release tag identify the saved files in this snapshot.
@@ -14,10 +14,10 @@ The date and release tag identify the saved files in this snapshot.
 
 Use the same snapshot tag for all three survival dimensions. The maintenance world is a separate save.
 
-- [world](https://github.com/open-fiestasmp/world/releases/tag/snapshot-2026-12-18-5)
-- [world-nether](https://github.com/open-fiestasmp/world-nether/releases/tag/snapshot-2026-12-18-5)
-- [world-the-end](https://github.com/open-fiestasmp/world-the-end/releases/tag/snapshot-2026-12-18-5)
-- [world-maintaince](https://github.com/open-fiestasmp/world-maintaince/releases/tag/snapshot-2026-12-18-5)
+- [world](https://github.com/open-fiestasmp/world/releases/tag/snapshot-2026-12-18-6)
+- [world-nether](https://github.com/open-fiestasmp/world-nether/releases/tag/snapshot-2026-12-18-6)
+- [world-the-end](https://github.com/open-fiestasmp/world-the-end/releases/tag/snapshot-2026-12-18-6)
+- [world-maintaince](https://github.com/open-fiestasmp/world-maintaince/releases/tag/snapshot-2026-12-18-6)
 
 ## Download and restore
 
@@ -29,6 +29,6 @@ Use the same snapshot tag for all three survival dimensions. The maintenance wor
 
 ## Snapshot notes
 
-The snapshot contains files saved on disk. Changes still in memory at capture time may be missing. Runtime WorldTier access markers are excluded. A downloadable release alone does not confirm that a full restore has been tested. World archives may contain player data; handle those files with care.
+The snapshot contains files saved on disk. Changes still in memory at capture time may be missing. Runtime WorldTier access markers are excluded. A downloadable release alone does not confirm that a full restore has been tested. Public snapshots omit dedicated player-data folders; older releases may contain them.
 
 FiestaSMP is a community project and is not affiliated with Mojang or Microsoft. Minecraft is not included with this archive.
